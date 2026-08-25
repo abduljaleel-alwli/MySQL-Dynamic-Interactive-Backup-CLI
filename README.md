@@ -25,8 +25,8 @@ A simple Node.js CLI tool for creating MySQL database backups.
 Clone the project:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
+git clone https://github.com/abduljaleel-alwli/MySQL-Dynamic-Interactive-Backup-CLI.git
+cd MySQL-Dynamic-Interactive-Backup-CLI
 ```
 
 Install dependencies:
