@@ -75,20 +75,6 @@ backups/
 └── my_database_2026-08-25T14-04-16-528.sql
 ```
 
-## Security
-
-Do not upload your `.env` file or database backups to GitHub.
-
-Add this to `.gitignore`:
-
-```gitignore
-node_modules/
-.env
-backups/
-*.sql
-*.sql.gz
-```
-
 ## Technologies
 
 - Node.js
