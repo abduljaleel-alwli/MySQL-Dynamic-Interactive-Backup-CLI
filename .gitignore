@@ -1,0 +1,12 @@
+# Dependency directories
+node_modules/
+
+# Local environment variables (contains keys/passwords)
+.env
+
+# Database backups and SQL dumps
+*.sql
+backups/
+
+# Common log files
+*.log
